@@ -1,0 +1,281 @@
+:root {
+  --bg:#0f172a;
+  --card:#1e293b;
+  --text:#fff;
+  --muted:#94a3b8;
+
+  --active:#22c55e;
+  --inactive:#ef4444;
+
+  --grad1:#06b6d4;
+  --grad2:#a855f7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui;
+  background: linear-gradient(135deg, var(--grad1), var(--grad2));
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  color: var(--text);
+}
+
+.container {
+  width: 100%;
+  max-width: 800px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+.subtitle {
+  margin: 8px 0 30px;
+  color: var(--muted);
+}
+
+/* Grid */
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Highlight Active Users */
+.card.active {
+  border: 2px solid var(--active);
+}
+
+.card.inactive {
+  border: 2px solid var(--inactive);
+}
+
+.status {
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.toggle {
+  background: var(--grad1);
+  color: black;
+}
+
+.remove {
+  background: var(--inactive);
+  color: white;
+}
+
+.empty {:root {
+
+  /* Theme Colors */
+  --bg: #0b0a09;
+  --card: #1a1410;
+  --text: #f5efe6;
+  --muted: #c4b8a6;
+
+  --brown1: #8b5e34;
+  --brown2: #b08968;
+
+  --active: #22c55e;
+  --inactive: #ef4444;
+
+  --border: rgba(255,255,255,0.12);
+  --shadow: 0 15px 35px rgba(0,0,0,0.6);
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, Arial;
+
+  background:
+    radial-gradient(600px 400px at 20% 15%, rgba(176,137,104,0.2), transparent 60%),
+    radial-gradient(600px 400px at 80% 25%, rgba(139,94,52,0.25), transparent 60%),
+    var(--bg);
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding: 50px 20px;
+  color: var(--text);
+}
+
+/* Main */
+
+.app {
+  width: 100%;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+  text-align: center;
+}
+
+/* Headings */
+
+h1 {
+  margin: 0;
+  font-size: 40px;
+  letter-spacing: 1px;
+
+  background: linear-gradient(90deg, var(--brown2), var(--brown1));
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.subtitle {
+  margin: 10px 0 35px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+/* Grid */
+
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+/* Cards */
+
+.card {
+  background: var(--card);
+  padding: 22px 20px;
+  border-radius: 20px;
+
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+/* Active / Inactive Highlight */
+
+.card.active {
+  border-left: 5px solid var(--active);
+}
+
+.card.inactive {
+  border-left: 5px solid var(--inactive);
+}
+
+/* Text */
+
+.card h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.email {
+  margin: 8px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.status {
+  margin: 10px 0;
+  font-weight: 600;
+}
+
+/* Buttons */
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+
+  margin-top: 18px;
+}
+
+.btn {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: none;
+
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 14px;
+
+  transition: 0.2s;
+}
+
+/* Toggle Button */
+
+.toggle {
+  background: linear-gradient(90deg, var(--brown2), var(--brown1));
+  color: #1a0f07;
+}
+
+.toggle:hover {
+  filter: brightness(1.1);
+}
+
+/* Remove Button */
+
+.remove {
+  background: #7f1d1d;
+  color: white;
+}
+
+.remove:hover {
+  background: #991b1b;
+}
+
+/* Empty Message */
+
+.empty {
+  font-size: 20px;
+  color: var(--muted);
+  margin-top: 40px;
+}
+  font-size: 18px;
+  margin-top: 30px;
+}

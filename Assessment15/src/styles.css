@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Extra styling to make it premium */
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-cocoa-950 text-sand-50;
+}
+
+::selection {
+  background: rgba(212, 44, 44, 0.35);
+}
